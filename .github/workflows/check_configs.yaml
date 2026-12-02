@@ -1,0 +1,31 @@
+name: Check configs
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  check:
+    name: 'Check configs'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+
+    steps:
+      # Checkout repository
+      - uses: actions/checkout@v7.0.1
+
+      - name: Install Dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends shellcheck
+
+      - name: Lint
+        run: shellcheck --severity=warning scripts/*.sh
+
+      # The format of the settings, pins, patches and local manifests, as the builder reads them
+      - name: Check configs
+        run: scripts/check_configs.sh

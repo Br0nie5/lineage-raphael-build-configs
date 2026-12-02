@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The proprietary vendor blobs of raphael and of its sm8150 platform, from TheMuppets: raphael is
+     unofficial, so roomservice does not fetch them. -->
+<manifest>
+  <remote name="vendorblobs" fetch="https://github.com/TheMuppets" />
+  <project name="proprietary_vendor_xiaomi_raphael" path="vendor/xiaomi/raphael" remote="vendorblobs" revision="lineage-23.2" />
+  <project name="proprietary_vendor_xiaomi_sm8150-common" path="vendor/xiaomi/sm8150-common" remote="vendorblobs" revision="lineage-23.2" />
+</manifest>

@@ -1,0 +1,6 @@
+device/xiaomi/raphael          2e8f89749ef3a8833b79c9a67733e192a903bd9e
+device/xiaomi/sm8150-common    64c30cb702dd8c1f7d4193cd2432bc4c0c9c186a
+kernel/xiaomi/sm8150           59220a048d04516e7fe1dfc094507930166a1e60
+hardware/xiaomi                f5b202281aab561d622274bcc4f9758993bbbd51
+vendor/xiaomi/raphael          0eed125c12e74addd2e116d5c7f5ba33295ca293
+vendor/xiaomi/sm8150-common    eea30efdd31677a1fa48168c4dcdea6852d3b039

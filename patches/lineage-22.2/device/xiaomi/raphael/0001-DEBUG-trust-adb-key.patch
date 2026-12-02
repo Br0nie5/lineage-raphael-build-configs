@@ -1,0 +1,12 @@
+diff --git a/device.mk b/device.mk
+index a140d98..4eaf32a 100644
+--- a/device.mk
++++ b/device.mk
+@@ -62,3 +62,7 @@ PRODUCT_SOONG_NAMESPACES += \
+ 
+ # Inherit from vendor blobs
+ $(call inherit-product, vendor/xiaomi/raphael/raphael-vendor.mk)
++
++# DEBUG ONLY (applied when IS_DEBUG_MODE=true): trust the adb public keys in adb_keys from the
++# first boot. adb_keys.sh copies the validated adb_keys file next to this device.mk.
++PRODUCT_ADB_KEYS := device/xiaomi/raphael/adb_keys

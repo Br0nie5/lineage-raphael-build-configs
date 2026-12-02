@@ -1,0 +1,10 @@
+diff --git a/device.mk b/device.mk
+--- a/device.mk
++++ b/device.mk
+@@ -62,3 +62,6 @@ PRODUCT_SOONG_NAMESPACES += \
+
++# Example: a system property set by your own patch.
++PRODUCT_SYSTEM_PROPERTIES += ro.custom.example=true
++
+ # Inherit from vendor blobs
+ $(call inherit-product, vendor/xiaomi/raphael/raphael-vendor.mk)

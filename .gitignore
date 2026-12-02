@@ -1,0 +1,5 @@
+# Public keys
+*.pub
+adb_keys
+# Local compose settings (e.g. BUILD_DIR)
+.env

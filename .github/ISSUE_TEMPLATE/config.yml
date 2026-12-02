@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Problem of the builder
+    url: https://github.com/Br0nie5/lineage-docker-builder/issues/new/choose
+    about: The image, the container or a build step fails, whatever the device.
+  - name: Security vulnerability
+    url: https://github.com/Br0nie5/lineage-raphael-build-configs/security/advisories/new
+    about: Report a vulnerability privately. Please do not open a public issue for it.
+  - name: Installation guide
+    url: https://github.com/Br0nie5/lineage-raphael-build-configs/blob/main/docs/install.md
+    about: Unlocking the bootloader, the recovery, installing LineageOS, Google apps or microG, updating.
+  - name: Documentation
+    url: https://github.com/Br0nie5/lineage-raphael-build-configs#readme
+    about: Building LineageOS for raphael, the patches and the pins.

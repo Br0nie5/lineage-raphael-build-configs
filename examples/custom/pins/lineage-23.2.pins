@@ -1,0 +1,16 @@
+# Your pins for LineageOS 23.2, on top of those of the raphael device configs: "<project path> <commit hash>".
+# A line here replaces the device configs' pin for the same project; "tip" unpins it.
+# Projects pinned nowhere use the tip of their branch.
+#
+# kernel/xiaomi/sm8150    fa00de56d5046b389aa5460d89b1517e28fe37eb
+# device/xiaomi/raphael   tip
+#
+# Your patches go in custom/patches/lineage-23.2/<project path>/NNNN-name.patch: they are
+# applied with those of the device configs. A file with the same name replaces the device configs'
+# patch, and an empty one disables it. Examples in custom/patches/lineage-23.2/device/xiaomi/raphael/
+# (rename one to .patch to use it):
+#   0002-example-add-system-property.patch.example   adds a patch of your own
+#   0001-DEBUG-trust-adb-key.patch.example           empty: disables the device configs' patch of that name
+#
+# The rest of this folder has the layout of the device configs too: confs/versions/lineage-23.2.conf
+# for your settings of 23.2, manifests/lineage-23.2/<name>.xml for your local manifests.
