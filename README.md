@@ -4,7 +4,7 @@ The device configs of the Xiaomi Mi 9T Pro / Redmi K20 Pro (`raphael`) for [line
 
 Supported versions: LineageOS 22.2 (Android 15) and 23.2 (Android 16).
 
-**Just want to install LineageOS on your phone?** Download a tested build from the [releases](https://github.com/Br0nie5/lineage-raphael-build-configs/releases), and follow the [installation guide](docs/install.md). You don't need to build anything.
+**Just want to install LineageOS on your phone?** Download a tested build from the releases of [LineageOS 23.2](https://github.com/Br0nie5/lineage-raphael-build-configs/releases?q=%22lineage-23.2%22&expanded=true) (Android 16) or [LineageOS 22.2](https://github.com/Br0nie5/lineage-raphael-build-configs/releases?q=%22lineage-22.2%22&expanded=true) (Android 15), and follow the [installation guide](docs/install.md). You don't need to build anything.
 
 ## Building
 
@@ -93,7 +93,7 @@ When a pinned project falls behind its branch, the build says so, and repeats it
 
 ## Releases
 
-Each tested build is published in the [releases](https://github.com/Br0nie5/lineage-raphael-build-configs/releases), with its zip, its checksum, its recovery and its snapshot, signed with the maintainer's keys: its release notes give the SHA-256 fingerprint of the certificate, to check the zip against. Its tag (`lineage-23.2-20261201`) is on the commit of these device configs that built it, so `DEVICE_CONFIGS_REF=<tag>` builds it again. The [release process](docs/releasing.md) has the details.
+Each tested build is published in the [releases](https://github.com/Br0nie5/lineage-raphael-build-configs/releases) ([23.2](https://github.com/Br0nie5/lineage-raphael-build-configs/releases?q=%22lineage-23.2%22&expanded=true), [22.2](https://github.com/Br0nie5/lineage-raphael-build-configs/releases?q=%22lineage-22.2%22&expanded=true)), with its zip, its checksum, its recovery and its snapshot, signed with the maintainer's keys: its release notes give the SHA-256 fingerprint of the certificate, to check the zip against. Its tag (`lineage-23.2-20261201`) is on the commit of these device configs that built it, so `DEVICE_CONFIGS_REF=<tag>` builds it again. The [release process](docs/releasing.md) has the details.
 
 ## Contributing
 

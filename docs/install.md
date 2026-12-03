@@ -13,7 +13,7 @@ raphael is not an official LineageOS device, so the LineageOS wiki has no page f
 ## What you need
 
 - A computer with `adb` and `fastboot`: see [Using ADB and fastboot](https://wiki.lineageos.org/adb_fastboot_guide.html) on the LineageOS wiki.
-- From the [release](https://github.com/Br0nie5/lineage-raphael-build-configs/releases) you install (or from `<build folder>/lineage-<version>/src/out/target/product/raphael/` for your own build):
+- From the release you install, among those of [LineageOS 23.2](https://github.com/Br0nie5/lineage-raphael-build-configs/releases?q=%22lineage-23.2%22&expanded=true) and [LineageOS 22.2](https://github.com/Br0nie5/lineage-raphael-build-configs/releases?q=%22lineage-22.2%22&expanded=true) (or from `<build folder>/lineage-<version>/src/out/target/product/raphael/` for your own build):
   - the LineageOS package, `lineage-<version>-<date>-UNOFFICIAL-raphael.zip` (`…-raphael-microg.zip` for microG), and its checksum, the same name followed by `.sha256sum`;
   - the recovery image, `recovery.img`.
 

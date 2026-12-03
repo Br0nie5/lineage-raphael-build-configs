@@ -27,7 +27,7 @@ There are no tests. A change of the patches, the pins or the local manifests is 
 
 - Commits and pull request titles are Conventional Commits: `type(scope): summary` (`fix(patches): …`, `docs(signing): …`). The pull request template asks for the builder version, the LineageOS version built, the variant and what was tested on the phone.
 - The spell checker's words are in `.vscode/settings.json` (`cSpell.words`, sorted): add a new technical word there. The docs spell "behaviour".
-- Adding a LineageOS version: `confs/versions/lineage-<version>.conf`, `manifests/lineage-<version>/vendor-blobs.xml`, pins and patches when needed, `LINEAGE_VERSION` in `confs/defaults.conf` when it becomes the latest, and the README. The builder's defaults (`lineage-${LINEAGE_VERSION}` for the branch and the work folder) fit a new version unless its `confs/versions/` overrides them: check them there.
+- Adding a LineageOS version: `confs/versions/lineage-<version>.conf`, `manifests/lineage-<version>/vendor-blobs.xml`, pins and patches when needed, `LINEAGE_VERSION` in `confs/defaults.conf` when it becomes the latest, and the README and docs/install.md (its row of MindTheGapps, its link to the releases of the version once one is published). The builder's defaults (`lineage-${LINEAGE_VERSION}` for the branch and the work folder) fit a new version unless its `confs/versions/` overrides them: check them there.
 - A patch removed because upstream fixed the problem loses its README row too.
 
 ## Layout (read by the builder)
